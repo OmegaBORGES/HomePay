@@ -48,7 +48,7 @@ export function HomePage() {
         </span>
         <h1 className="max-w-3xl text-4xl font-semibold tracking-tight text-stone-900 md:text-5xl">Do primeiro sonho às chaves — e depois delas.</h1>
         <p className="max-w-2xl text-lg text-stone-600">
-          O HomePay explica como comprar um imóvel do zero, simula financiamento e Minha Casa Minha Vida e organiza cada pagamento, comprovante, planta e vídeo do seu imóvel.
+          O HomeKey explica como comprar um imóvel do zero, simula financiamento e Minha Casa Minha Vida e organiza cada pagamento, comprovante, planta e vídeo do seu imóvel.
         </p>
         <div className="flex flex-wrap gap-3">
           <ButtonLink to={user ? "/imoveis" : "/entrar"}>{user ? "Ir para meus imóveis" : "Criar conta grátis"}</ButtonLink>

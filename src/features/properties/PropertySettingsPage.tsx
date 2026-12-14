@@ -50,7 +50,7 @@ export function PropertySettingsPage() {
   return (
     <div className="grid gap-6 xl:grid-cols-[1fr_420px]">
       <Card>
-        <CardHeader title="Dados do imóvel" description="Metragem, valores e datas usados em todos os cálculos do HomePay." />
+        <CardHeader title="Dados do imóvel" description="Metragem, valores e datas usados em todos os cálculos do HomeKey." />
         <form onSubmit={onSubmit} className="flex flex-col gap-5" noValidate>
           <fieldset disabled={!canEdit} className="contents">
             <PropertyFormFields form={form} />

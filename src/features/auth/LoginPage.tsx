@@ -74,7 +74,7 @@ export function LoginPage() {
         <div className="mx-auto mb-3 flex size-12 items-center justify-center rounded-2xl bg-brand-700 text-white">
           <Home className="size-6" />
         </div>
-        <h1 className="text-2xl font-semibold">Bem-vindo ao HomePay</h1>
+        <h1 className="text-2xl font-semibold">Bem-vindo ao HomeKey</h1>
         <p className="mt-1 text-sm text-stone-500">Seu imóvel organizado do primeiro passo até a mudança.</p>
       </div>
       <div className="rounded-2xl border border-stone-200 bg-white p-6 shadow-sm">

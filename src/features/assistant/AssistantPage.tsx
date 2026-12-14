@@ -21,7 +21,7 @@ export function AssistantPage() {
   return (
     <div className="flex flex-col gap-6">
       <PageHeader
-        title="Assistente HomePay"
+        title="Assistente HomeKey"
         description="Tire dúvidas sobre compra de imóvel em linguagem simples: financiamento, entrada, FGTS, documentação e Minha Casa Minha Vida."
       />
       <ChatPanel

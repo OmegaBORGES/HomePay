@@ -18,21 +18,21 @@ $$;
 
 grant execute on function public.property_id_from_storage_path(text) to authenticated;
 
-create policy homepay_objects_select on storage.objects
+create policy homekey_objects_select on storage.objects
   for select to authenticated
   using (
     bucket_id in ('receipts', 'floor-plans', 'media')
     and public.is_property_member(public.property_id_from_storage_path(name))
   );
 
-create policy homepay_objects_insert on storage.objects
+create policy homekey_objects_insert on storage.objects
   for insert to authenticated
   with check (
     bucket_id in ('receipts', 'floor-plans', 'media')
     and public.can_edit_property(public.property_id_from_storage_path(name))
   );
 
-create policy homepay_objects_delete on storage.objects
+create policy homekey_objects_delete on storage.objects
   for delete to authenticated
   using (
     bucket_id in ('receipts', 'floor-plans', 'media')

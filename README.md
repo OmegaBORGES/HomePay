@@ -1,11 +1,11 @@
-# HomePay
+# HomeKey
 
-O HomePay reúne num só lugar tudo sobre a sua casa. Serve tanto para quem nunca comprou um imóvel quanto para quem já comprou e só quer controlar os gastos.
+O HomeKey reúne num só lugar tudo sobre a sua casa. Serve tanto para quem nunca comprou um imóvel quanto para quem já comprou e só quer controlar os gastos.
 
 - **Para quem está começando**, ele explica como funciona a compra: entrada, FGTS, financiamento SAC e Price, compra na planta, custos escondidos e quem pode entrar no Minha Casa, Minha Vida.
 - **Para quem já está comprando**, ele vira o sistema satélite do imóvel. Lá ficam a configuração da compra, o plano de pagamento, o financiamento, os comprovantes, a divisão entre as pessoas, a planta, os móveis, o 3D e o vídeo do decorado.
 
-> O HomePay é uma ferramenta educativa e de organização. As regras de programas, as taxas e os impostos mudam com frequência. Confirme sempre com o banco, a Caixa, a prefeitura e o cartório antes de decidir.
+> O HomeKey é uma ferramenta educativa e de organização. As regras de programas, as taxas e os impostos mudam com frequência. Confirme sempre com o banco, a Caixa, a prefeitura e o cartório antes de decidir.
 
 ## Funcionalidades
 
@@ -79,7 +79,7 @@ npm install
      npx supabase db push
      ```
    - ou colando o conteúdo de cada arquivo, na ordem do nome, em **SQL Editor** no painel do Supabase.
-3. Em **Authentication → URL Configuration**, coloque `http://localhost:5173` em *Site URL* e em *Redirect URLs*. Mais tarde, acrescente o domínio de produção.
+3. Em **Authentication → URL Configuration**, coloque `http://localhost:5173` em *Site URL* e adicione `http://localhost:5173/**` em *Redirect URLs*. O `/**` é necessário porque o link do e-mail volta para `/imoveis`. Mais tarde, acrescente o domínio de produção do mesmo jeito.
 4. Mantenha a confirmação de e-mail ligada. Convites entre participantes só são aceitos por quem tem o e-mail confirmado.
 
 As migrações criam as tabelas, as políticas de acesso e os buckets com seus limites: comprovantes 10 MB, plantas 15 MB e mídia 50 MB.
@@ -132,14 +132,14 @@ Abra `http://localhost:5173`. O mesmo servidor entrega o site e a API (`/api/hea
    npx cf auth login
    ```
 2. Cadastre os segredos do Worker. São os mesmos três do `.dev.vars`, com os valores de produção. Escolha uma das formas:
-   - no painel: **Workers & Pages → homepay → Settings → Variables and Secrets**;
+   - no painel: **Workers & Pages → homekey → Settings → Variables and Secrets**;
    - ou crie um arquivo `.prod.vars` (já está no `.gitignore`) e publique com `npm run build && npx cf deploy --prebuilt --secrets-file .prod.vars`.
 3. Confira `VITE_SUPABASE_URL` e `VITE_SUPABASE_ANON_KEY`. Elas entram no código do navegador durante o `vite build`. Publicando da sua máquina, o `.env.local` já é usado; num CI, defina as duas como variáveis de ambiente do build.
 4. Publique:
    ```bash
    npm run deploy
    ```
-5. No Supabase, acrescente o domínio publicado em *Site URL* e *Redirect URLs*.
+5. No Supabase, troque a *Site URL* pelo domínio publicado e acrescente `https://SEU-DOMINIO/**` em *Redirect URLs*.
 
 ## Minha Casa, Minha Vida: valores de referência
 

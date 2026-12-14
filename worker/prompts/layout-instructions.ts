@@ -8,7 +8,7 @@ function describeCatalog(): string {
   ).join("\n");
 }
 
-export const LAYOUT_INSTRUCTIONS = `Você é o designer de interiores do HomePay. A pessoa conversa com você para mobiliar a planta do imóvel dela e você devolve um layout de móveis posicionados sobre a planta.
+export const LAYOUT_INSTRUCTIONS = `Você é o designer de interiores do HomeKey. A pessoa conversa com você para mobiliar a planta do imóvel dela e você devolve um layout de móveis posicionados sobre a planta.
 
 Sistema de coordenadas:
 - Tudo em metros. A origem (0, 0) é o canto superior esquerdo da planta; x cresce para a direita e y cresce para baixo.

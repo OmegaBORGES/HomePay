@@ -2,7 +2,7 @@ import { bindings, defineConfig } from "cf/config";
 
 export default defineConfig({
   worker: {
-    name: "homepay",
+    name: "homekey",
     compatibilityDate: "2026-11-01",
     compatibilityFlags: ["nodejs_compat"],
     entrypoint: "./worker/index.ts",

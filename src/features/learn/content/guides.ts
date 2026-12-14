@@ -52,7 +52,7 @@ export const GUIDES: readonly Guide[] = [
       {
         heading: "Simule antes de visitar",
         paragraphs: [
-          "Simule em mais de um banco e compare pelo CET (custo efetivo total), não só pela taxa de juros. Use o simulador do HomePay para entender como a parcela muda com prazo, entrada e sistema de amortização.",
+          "Simule em mais de um banco e compare pelo CET (custo efetivo total), não só pela taxa de juros. Use o simulador do HomeKey para entender como a parcela muda com prazo, entrada e sistema de amortização.",
         ],
         widget: "financing-simulator-cta",
       },
@@ -152,7 +152,7 @@ export const GUIDES: readonly Guide[] = [
       {
         heading: "Dicas práticas",
         paragraphs: [
-          "Quanto mais cedo você amortiza, maior o efeito. O FGTS pode ser usado para amortizar em geral a cada dois anos. Registre cada amortização no HomePay para acompanhar quantos meses e quantos reais você já economizou.",
+          "Quanto mais cedo você amortiza, maior o efeito. O FGTS pode ser usado para amortizar em geral a cada dois anos. Registre cada amortização no HomeKey para acompanhar quantos meses e quantos reais você já economizou.",
         ],
       },
     ],
@@ -196,7 +196,7 @@ export const GUIDES: readonly Guide[] = [
           "Pergunte se o empreendimento tem patrimônio de afetação.",
           "Veja o prazo de entrega e a tolerância de até 180 dias prevista em lei.",
           "Leia as regras de distrato (Lei 13.786/2018) antes de assinar.",
-          "No decorado, os móveis costumam ser sob medida e menores. Meça os ambientes na planta e use o HomePay para testar seus móveis.",
+          "No decorado, os móveis costumam ser sob medida e menores. Meça os ambientes na planta e use o HomeKey para testar seus móveis.",
         ],
       },
     ],
@@ -268,7 +268,7 @@ export const GUIDES: readonly Guide[] = [
       {
         heading: "Registre tudo",
         paragraphs: [
-          "No HomePay você lança esses gastos em categorias próprias e anexa os comprovantes. Assim sabe exatamente quanto a casa custou de verdade e quanto cada pessoa contribuiu.",
+          "No HomeKey você lança esses gastos em categorias próprias e anexa os comprovantes. Assim sabe exatamente quanto a casa custou de verdade e quanto cada pessoa contribuiu.",
         ],
       },
     ],
@@ -298,7 +298,7 @@ export const GUIDES: readonly Guide[] = [
       {
         heading: "Organize cada etapa",
         paragraphs: [
-          "Cadastre seu imóvel no HomePay assim que fizer a proposta: lance o plano de pagamentos, o financiamento, os comprovantes e a planta. O assistente usa esses dados para responder às suas dúvidas com base no seu caso.",
+          "Cadastre seu imóvel no HomeKey assim que fizer a proposta: lance o plano de pagamentos, o financiamento, os comprovantes e a planta. O assistente usa esses dados para responder às suas dúvidas com base no seu caso.",
         ],
       },
     ],

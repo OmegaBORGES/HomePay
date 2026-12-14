@@ -1,4 +1,4 @@
-project_id = "homepay"
+project_id = "homekey"
 
 [api]
 enabled = true
@@ -12,10 +12,10 @@ major_version = 17
 [auth]
 enabled = true
 site_url = "http://localhost:5173"
-additional_redirect_urls = ["http://localhost:5173"]
+additional_redirect_urls = ["http://localhost:5173/**"]
 
 [auth.email]
-enable_signup = true
+enabled = true
 enable_confirmations = true
 
 [storage]

@@ -47,7 +47,7 @@ export function AppShell() {
             <span className="flex size-8 items-center justify-center rounded-lg bg-brand-700 text-white">
               <Home className="size-4" />
             </span>
-            HomePay
+            HomeKey
           </Link>
           <nav aria-label="Principal" className="flex flex-1 gap-1 overflow-x-auto">
             {NAVIGATION.map((item) => (
@@ -64,7 +64,7 @@ export function AppShell() {
       </main>
       <footer className="border-t border-stone-200 bg-white">
         <div className="mx-auto max-w-7xl px-4 py-6 text-xs text-stone-500">
-          HomePay é uma ferramenta educativa e de organização. Valores de programas, taxas e impostos mudam com frequência:
+          HomeKey é uma ferramenta educativa e de organização. Valores de programas, taxas e impostos mudam com frequência:
           confirme sempre com o banco, a Caixa, a prefeitura e o cartório antes de decidir.
         </div>
       </footer>

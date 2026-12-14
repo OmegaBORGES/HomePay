@@ -6,7 +6,7 @@ import { APP_ENV } from "@/lib/env.ts";
 function SupabaseSetupNotice() {
   return (
     <div className="mx-auto max-w-2xl py-10">
-      <Alert tone="warning" title="Conecte o HomePay ao Supabase">
+      <Alert tone="warning" title="Conecte o HomeKey ao Supabase">
         <p>
           Para cadastrar imóveis, pagamentos e plantas, crie um projeto no Supabase, aplique as migrações da pasta{" "}
           <code>supabase/migrations</code> e preencha <code>VITE_SUPABASE_URL</code> e <code>VITE_SUPABASE_ANON_KEY</code> no
